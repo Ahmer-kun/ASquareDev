@@ -2,7 +2,7 @@
 
 Personal portfolio of Muhammad Ahmer (A² Dev), a MERN Stack and Web3 developer. The site features project showcases, technical writing, and development services.
 
-Live: [asquardev.vercel.app](https://asquardev.vercel.app/)
+Live: [a-square-dev.vercel.app](https://a-square-dev.vercel.app/)
 
 ## Built With
 

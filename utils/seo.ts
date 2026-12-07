@@ -5,7 +5,7 @@
 // are just sane defaults for the very first paint / for crawlers that don't
 // execute JS — this is what keeps every real route accurate after that.
 
-export const SITE_URL = 'https://asquardev.vercel.app';
+export const SITE_URL = 'https://a-square-dev.vercel.app';
 
 export interface SEOOptions {
   title: string;

@@ -3,26 +3,52 @@ import { Link } from 'react-router-dom';
 
 const Resume: React.FC = () => {
   const skills = {
-    Languages:  ['JavaScript', 'Solidity'],
+    Languages:  ['JavaScript', 'TypeScript', 'Python', 'Solidity'],
     Frontend:   ['React.js', 'Next.js', 'HTML5', 'CSS3', 'Redux', 'Tailwind CSS'],
-    Backend:    ['Node.js', 'Express.js', 'REST API'],
+    Backend:    ['Node.js', 'Express.js', 'REST APIs'],
     Database:   ['MongoDB', 'SQL'],
     Blockchain: ['Ethereum', 'Web3.js', 'Smart Contracts', 'MetaMask'],
-    Security:   ['JWT', 'Role-Based Access Control'],
-    Tools:      ['Git', 'GitHub', 'Postman', 'Wireshark', 'Vite'],
-    OS:         ['Windows', 'Linux'],
+    Security:   ['JWT', 'RBAC', 'Burp Suite', 'Metasploit', 'Nmap', 'Nessus', 'Wireshark'],
+    'Core CS':  ['Data Structures & Algorithms', 'OOP', 'Operating Systems', 'Computer Networks (TCP/IP, DNS, DHCP)', 'System Administration'],
+    Tools:      ['Git', 'GitHub', 'Postman', 'Docker', 'Bash', 'PowerShell', 'Vite'],
   };
 
   const experience = [
+    {
+      title: 'Trainee Developer',
+      company: 'Techoid',
+      period: 'Jun 2026 – Jul 2026',
+      points: [
+        'Completed a 2-month summer internship in the Software Development department.',
+        'Carried out assigned development duties responsibly, showing strong professional commitment.',
+      ],
+    },
+    {
+      title: 'Web Development & Designing Intern',
+      company: 'Synent Technologies (Remote)',
+      period: 'Apr 2026 – May 2026',
+      points: [
+        'Worked independently on corporate web development projects, handling front-end design and development end-to-end (SYN-SIP AICTE Internship program).',
+        'Recognized for strong technical proficiency, self-driven work ethic, and consistent delivery within deadlines.',
+      ],
+    },
     {
       title: 'Marketing Intern',
       company: 'BariTechSol',
       period: 'Aug 2025 – Sep 2025',
       points: [
-        'Contributed to front-end tasks using HTML, CSS, and JavaScript.',
-        'Revamped 5+ social media campaigns — achieved 15% increase in engagement.',
-        'Conducted keyword research and applied SEO fundamentals to content strategy.',
-        'Tracked website traffic using Google Analytics and Search Console.',
+        'Conducted keyword research, SEO audits, and analyzed website traffic via Google Analytics and Search Console.',
+        'Contributed to front-end tasks (HTML, CSS, JavaScript) and supported 5+ social media campaigns.',
+      ],
+    },
+    {
+      title: 'Cyber Security Intern',
+      company: 'Hack Secure (Remote)',
+      period: 'Apr 2025 – May 2025',
+      points: [
+        'Assisted in 3+ vulnerability assessments and penetration testing exercises using Nmap, Nessus, Wireshark, Burp Suite, and Metasploit.',
+        'Supported incident response, contributing to root cause analysis and drafting incident reports.',
+        'Completed CTF challenges and other assigned security tasks independently.',
       ],
     },
   ];
@@ -30,9 +56,21 @@ const Resume: React.FC = () => {
   const projects = [
     {
       name: 'MediCheck',
-      desc: 'Pharmaceutical supply chain tracking system using Ethereum smart contracts and MongoDB.',
+      desc: 'Pharmaceutical supply chain tracking system using Ethereum smart contracts and MongoDB, with 15+ REST APIs and MetaMask login.',
       stack: 'Node.js · Express · MongoDB · Solidity · Web3.js · JWT',
       link: 'https://medicheck-eight.vercel.app/',
+    },
+    {
+      name: 'SalesMind AI',
+      desc: 'AI-powered sales assistant for SMEs: lead management, AI-written outreach emails and 0–100 lead scoring.',
+      stack: 'React · Node.js · Express · MongoDB · OpenAI API · JWT',
+      link: 'https://github.com/Ahmer-kun',
+    },
+    {
+      name: 'VidDown',
+      desc: 'Multi-platform video downloader (YouTube, Instagram, TikTok, Facebook, X) deployed with Docker Compose, PM2 and Nginx.',
+      stack: 'Next.js · TypeScript · Node.js · Express · yt-dlp · FFmpeg',
+      link: 'https://github.com/Ahmer-kun',
     },
     {
       name: 'Midway Hospital',
@@ -41,9 +79,15 @@ const Resume: React.FC = () => {
       link: 'https://midway-green.vercel.app/',
     },
     {
+      name: 'NexHub',
+      desc: 'Dark-mode project portfolio hub with live search, tag filtering and scroll-reveal animations. Zero dependencies.',
+      stack: 'HTML5 · CSS3 · Vanilla JavaScript',
+      link: 'https://nex-hub-portfolio.vercel.app/',
+    },
+    {
       name: 'A-Square Dev Portfolio',
       desc: 'Personal developer portfolio with EmailJS contact form, SEO-optimised and deployed on Vercel.',
-      stack: 'Next.js · React · Tailwind CSS · EmailJS',
+      stack: 'React · Vite · TypeScript · Tailwind CSS · EmailJS',
       link: 'https://a-square-dev.vercel.app/',
     },
     {
@@ -62,7 +106,8 @@ const Resume: React.FC = () => {
 
   const certifications = [
     { name: 'IBM Full Stack JavaScript Developer', issuer: 'IBM' },
-    { name: 'Certified in Cybersecurity (CC)',      issuer: 'ISC2' },
+    { name: 'IBM Cybersecurity Analyst',            issuer: 'IBM' },
+    { name: 'Certified in Cybersecurity (CC) Training Course', issuer: 'ISC2 · Coursera' },
     { name: 'Google IT Support Professional',       issuer: 'Google' },
   ];
 
@@ -124,10 +169,10 @@ const Resume: React.FC = () => {
         <section className="mb-20">
           <SectionTitle>Summary</SectionTitle>
           <p className="text-slate-400 text-lg leading-relaxed max-w-4xl">
-            Computer Science undergraduate at Iqra University specialising in Full-Stack (MERN) and Blockchain
+            Computer Science graduate from Iqra University specialising in Full-Stack (MERN) and Blockchain
             development. Experienced building RESTful APIs, JWT-secured backends, and Ethereum smart contract
-            integrations. Strong cybersecurity foundations, 5 production apps shipped, and a bias for clean,
-            scalable code.
+            integrations. Four internships across software development, web, cybersecurity and digital marketing,
+            10+ projects built, and a bias for clean, scalable code.
           </p>
         </section>
 
@@ -154,7 +199,7 @@ const Resume: React.FC = () => {
         <section className="mb-20">
           <SectionTitle>Experience</SectionTitle>
           {experience.map((job, i) => (
-            <div key={i} className="border-l-2 border-blue-500/30 pl-8">
+            <div key={i} className="border-l-2 border-blue-500/30 pl-8 mb-12 last:mb-0">
               <div className="flex flex-wrap justify-between items-start mb-4">
                 <div>
                   <h3 className="text-xl font-black uppercase tracking-wider text-white">{job.title}</h3>
@@ -203,7 +248,7 @@ const Resume: React.FC = () => {
                 <p className="text-slate-500 text-xs leading-relaxed flex-1">{p.desc}</p>
                 <p className="text-[10px] font-bold text-slate-600 uppercase tracking-widest">{p.stack}</p>
                 <span className="text-[10px] font-black uppercase tracking-widest text-blue-500 flex items-center gap-1 mt-1">
-                  Live Demo <i className="fas fa-arrow-right text-[8px]"></i>
+                  {p.link.includes('github.com') ? 'View on GitHub' : 'Live Demo'} <i className="fas fa-arrow-right text-[8px]"></i>
                 </span>
               </a>
             ))}
@@ -217,10 +262,13 @@ const Resume: React.FC = () => {
             <div className="border border-white/10 p-6 bg-white/[0.02]">
               <div className="flex justify-between items-start mb-2">
                 <h3 className="text-sm font-black uppercase tracking-wider text-white">BSc Computer Science</h3>
-                <span className="text-[10px] font-black text-blue-500 shrink-0 ml-4">2022 – 2026</span>
+                <span className="text-[10px] font-black text-blue-500 shrink-0 ml-4">2021 – 2026</span>
               </div>
               <p className="text-slate-400 text-sm font-bold mb-1">Iqra University, Karachi</p>
-              <p className="text-slate-600 text-[10px] uppercase tracking-widest">MERN · Blockchain · Cybersecurity</p>
+              <p className="text-slate-600 text-[10px] uppercase tracking-widest mb-2">Relevant Coursework</p>
+              <p className="text-slate-400 text-xs leading-relaxed">
+                Financial Accounting Principles · E-Business · Academic &amp; Professional Writing · Communication Skills
+              </p>
             </div>
           </section>
 

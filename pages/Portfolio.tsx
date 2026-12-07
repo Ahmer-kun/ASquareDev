@@ -37,7 +37,7 @@ const Portfolio: React.FC = () => {
       category: 'FullStack / Blockchain / Web3',
       description: 'A decentralized medical record system built for transparency and security, allowing users to control their healthcare data.',
       image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800',
-      tech: ['Solidity', 'React', 'Ethers.js', 'Node.js'],
+      tech: ['Solidity', 'Web3.js', 'Node.js', 'Express', 'MongoDB', 'JWT'],
       link: 'https://medicheck-eight.vercel.app/'
     },
     {
@@ -53,8 +53,32 @@ const Portfolio: React.FC = () => {
       category: 'Frontend',
       description: 'A simple, responsive, and modern hospital website designed to display hospital details, departments, doctors, services, and contact information. Features a clean, user-friendly interface with appointment forms and Google Maps integration.',
       image: 'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&q=80&w=800',
-      tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
+      tech: ['React', 'Vite', 'Tailwind CSS', 'Responsive Design'],
       link: 'https://midway-green.vercel.app/'
+    },
+    {
+      title: 'SalesMind AI',
+      category: 'Full Stack / AI',
+      description: 'An AI-powered sales assistant for SMEs with lead management, AI-generated outreach emails and follow-ups, and lead scoring (0–100 with reasoning). Includes JWT auth, Google OAuth, email MFA and an analytics dashboard with pipeline charts.',
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800',
+      tech: ['React', 'Node.js', 'Express', 'MongoDB', 'OpenAI API', 'JWT'],
+      link: 'https://github.com/Ahmer-kun'
+    },
+    {
+      title: 'VidDown',
+      category: 'Full Stack',
+      description: 'A multi-platform video downloader supporting YouTube, Instagram, TikTok, Facebook and X with multi-format export. Deployed with Docker Compose, PM2 and Nginx, using yt-dlp and FFmpeg for extraction and conversion.',
+      image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800',
+      tech: ['Next.js', 'TypeScript', 'Node.js', 'Express', 'yt-dlp', 'FFmpeg', 'Docker'],
+      link: 'https://github.com/Ahmer-kun'
+    },
+    {
+      title: 'NexHub',
+      category: 'Frontend',
+      description: 'A dark-mode project portfolio aggregator with dynamic project cards, live search, tag filtering and scroll-reveal animations. Built with zero dependencies.',
+      image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800',
+      tech: ['HTML5', 'CSS3', 'Vanilla JavaScript'],
+      link: 'https://nex-hub-portfolio.vercel.app/'
     },
     {
       title: 'Pulse Chat Engine',
