@@ -1,11 +1,10 @@
 // App.tsx
 import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
-import Services from './pages/Services';
+import About from './pages/About';
 import Portfolio from './pages/Portfolio';
 import Contact from './pages/Contact';
-import Resume from './pages/Resume';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
@@ -21,9 +20,9 @@ const routeMeta: Record<string, { title: string; description: string }> = {
     title: `${baseTitle} - Full Stack Developer`,
     description: "Portfolio of Ahmer Amir (A² Dev), a Full Stack MERN and Web3 developer specializing in React, Node.js, and blockchain-powered applications.",
   },
-  "/services": {
-    title: `${baseTitle} - Skills & Expertise`,
-    description: "Explore the technical skills and development services offered by Ahmer Amir, including React, Node.js, MongoDB, and Web3 development.",
+  "/about": {
+    title: `${baseTitle} - About Me`,
+    description: "About Ahmer Amir (A² Dev): a Computer Science graduate and Full Stack MERN and Web3 developer with internships in software development, cybersecurity and digital marketing.",
   },
   "/portfolio": {
     title: `${baseTitle} - Projects & Portfolio`,
@@ -33,9 +32,9 @@ const routeMeta: Record<string, { title: string; description: string }> = {
     title: `${baseTitle} - Contact & Hiring`,
     description: "Get in touch with Ahmer Amir to discuss your next web or blockchain development project.",
   },
-  "/resume": {
-    title: `${baseTitle} - Resume / CV`,
-    description: "View the resume and CV of Ahmer Amir, a Full Stack MERN and Web3 developer.",
+  "/blog": {
+    title: `${baseTitle} - Blog`,
+    description: "Articles by Ahmer Amir on MERN development, Web3, web security, deployment, SEO and starting a career in tech.",
   },
 };
 
@@ -66,11 +65,13 @@ const App: React.FC = () => {
         <main id="main-content" className="flex-grow pt-20">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/services" element={<Services />} />
+            <Route path="/about" element={<About />} />
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/portfolio/:blogId" element={<Portfolio />} />
             <Route path="/contact" element={<Contact />} />
-            <Route path="/resume" element={<Resume />} />
+            <Route path="/blog" element={<Portfolio initialView="Blogs" />} />
+            <Route path="/resume" element={<Navigate to="/about" replace />} />
+            <Route path="/services" element={<Navigate to="/about" replace />} />
           </Routes>
         </main>
 

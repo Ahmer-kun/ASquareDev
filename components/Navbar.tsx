@@ -16,10 +16,10 @@ const Navbar: React.FC = () => {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'Skills', path: '/services' },
+    { name: 'About', path: '/about' },
     { name: 'Projects', path: '/portfolio' },
-    { name: 'Resume', path: '/resume' },
-    { name: 'Connect', path: '/contact' },
+    { name: 'Blog', path: '/blog' },
+    { name: 'Contact', path: '/contact' },
   ];
 
   return (

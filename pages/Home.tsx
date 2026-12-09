@@ -34,6 +34,10 @@ const Home: React.FC = () => {
             <Link to="/portfolio" className="w-full sm:w-auto px-10 py-4 border border-white/10 hover:border-white/40 text-white font-black uppercase text-xs tracking-widest transition-all">
               See My Projects
             </Link>
+            <a href="/Muhammad_Ahmer_CV.pdf" download="Muhammad_Ahmer_CV.pdf" className="inline-flex items-center gap-3 text-slate-400 hover:text-white text-xs font-black uppercase tracking-widest transition-colors">
+              <i className="fas fa-download" aria-hidden="true"></i>
+              Download CV
+            </a>
           </nav>
         </div>
 

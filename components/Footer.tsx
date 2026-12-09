@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
@@ -48,10 +47,10 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="font-black mb-8 text-white uppercase text-[10px] tracking-[0.3em]">Core Skills</h4>
             <ul className="space-y-4 text-[10px] font-bold uppercase tracking-widest text-slate-500">
-              <li><Link to="/services" className="hover:text-white transition-colors">React & Frontend</Link></li>
-              <li><Link to="/services" className="hover:text-white transition-colors">Node & Backend</Link></li>
-              <li><Link to="/services" className="hover:text-white transition-colors">Web3 & Blockchain</Link></li>
-              <li><Link to="/services" className="hover:text-white transition-colors">Database Design</Link></li>
+              <li><Link to="/about" className="hover:text-white transition-colors">React & Frontend</Link></li>
+              <li><Link to="/about" className="hover:text-white transition-colors">Node & Backend</Link></li>
+              <li><Link to="/about" className="hover:text-white transition-colors">Web3 & Blockchain</Link></li>
+              <li><Link to="/about" className="hover:text-white transition-colors">Database Design</Link></li>
             </ul>
           </div>
 
@@ -59,9 +58,12 @@ const Footer: React.FC = () => {
             <h4 className="font-black mb-8 text-white uppercase text-[10px] tracking-[0.3em]">Quick Links</h4>
             <ul className="space-y-4 text-[10px] font-bold uppercase tracking-widest text-slate-500">
               <li><Link to="/" className="hover:text-white transition-colors">Homepage</Link></li>
+              <li><Link to="/about" className="hover:text-white transition-colors">About</Link></li>
               <li><Link to="/portfolio" className="hover:text-white transition-colors">My Work</Link></li>
+              <li><Link to="/blog" className="hover:text-white transition-colors">Blog</Link></li>
               <li><Link to="/contact" className="hover:text-white transition-colors">Connect</Link></li>
               <li><a href="https://github.com/Ahmer-kun" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a></li>
+              <li><a href="/Muhammad_Ahmer_CV.pdf" download="Muhammad_Ahmer_CV.pdf" className="hover:text-white transition-colors">Download CV</a></li>
             </ul>
           </div>
 

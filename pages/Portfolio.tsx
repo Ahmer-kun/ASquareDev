@@ -27,10 +27,15 @@ interface Blog {
 
 const BLOG_IMAGE_FALLBACK = 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=1200';
 
-const Portfolio: React.FC = () => {
+const Portfolio: React.FC<{ initialView?: 'Projects' | 'Blogs' }> = ({ initialView }) => {
   const { blogId } = useParams<{ blogId?: string }>();
   const navigate = useNavigate();
-  const [view, setView] = useState<'Projects' | 'Blogs'>('Projects');
+  const [view, setView] = useState<'Projects' | 'Blogs'>(initialView ?? 'Projects');
+
+  // Keep the tab in sync when moving between /portfolio and /blog
+  useEffect(() => {
+    setView(initialView ?? 'Projects');
+  }, [initialView]);
   const [selectedTag, setSelectedTag] = useState<string | null>(null);
 
   const projects: Project[] = [
@@ -806,12 +811,12 @@ const Portfolio: React.FC = () => {
       <article className="min-h-screen bg-[#050505] pt-32 pb-32 animate-fadeIn">
         <div className="max-w-5xl mx-auto px-6 space-y-16">
           <button 
-            onClick={() => navigate('/portfolio')}
+            onClick={() => navigate('/blog')}
             className="group flex items-center gap-4 text-slate-500 hover:text-white transition-colors"
-            aria-label="Back to Portfolio"
+            aria-label="Back to Blog"
           >
             <i className="fas fa-arrow-left text-sm group-hover:-translate-x-1 transition-transform"></i>
-            <span className="text-[10px] font-black uppercase tracking-[0.3em]">Back to Portfolio</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.3em]">Back to Blog</span>
           </button>
 
           <header className="space-y-10">
@@ -890,10 +895,10 @@ const Portfolio: React.FC = () => {
                     <p className="text-slate-500 text-sm font-bold uppercase tracking-widest">Liked this article? Let's discuss your next project.</p>
                   </div>
                   <button 
-                    onClick={() => { navigate('/portfolio'); window.scrollTo(0, 0); }}
+                    onClick={() => { navigate('/blog'); window.scrollTo(0, 0); }}
                     className="px-12 py-6 bg-white text-black font-black uppercase text-[10px] tracking-[0.3em] hover:bg-blue-600 hover:text-white transition-all shadow-2xl shadow-blue-600/10"
                   >
-                    Back to Portfolio
+                    Back to Blog
                   </button>
                 </div>
               </footer>
